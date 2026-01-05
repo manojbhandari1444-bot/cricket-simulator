@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ultimate Cricket Simulator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+<h1>🌏 Ultimate Cricket Analytics Simulator</h1>
+</header>
+
+<main>
+<label>Team A:</label>
+<select id="teamA"></select>
+
+<label>Team B:</label>
+<select id="teamB"></select>
+
+<label>Match Type:</label>
+<select id="matchType">
+<option>T20</option>
+<option>ODI</option>
+<option>Test</option>
+</select>
+
+<button onclick="simulateMatch()">Start Match Simulation</button>
+
+<div class="progress-container">
+    <div id="teamAProgress" class="progress-bar"><img id="logoA" src="">0%</div>
+</div>
+<div class="progress-container">
+    <div id="teamBProgress" class="progress-bar"><img id="logoB" src="">0%</div>
+</div>
+
+<div class="result" id="result"></div>
+
+<h3>Live Commentary:</h3>
+<div id="commentary"></div>
+
+</main>
+
+<canvas id="confettiCanvas"></canvas>
+<audio id="winSound" src="winner.mp3"></audio>
+<div id="tooltip" class="tooltip"></div>
+
+<script src="scripts.js" defer></script>
+</body>
+</html>
